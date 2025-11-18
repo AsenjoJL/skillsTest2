@@ -3,7 +3,7 @@
     $servername = 'localhost';
     $username = 'root';
     $password = '';
-    $database = 'elections_db';
+    $database = 'elect_db';
     $port = 3307;
 
     $connection = new mysqli("$servername", "$username", "$password", "$database", $port);
